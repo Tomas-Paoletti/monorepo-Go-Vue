@@ -55,6 +55,17 @@ Los huecos se marcan **inline** con `[NEEDS CLARIFICATION: <pregunta>]` en el lu
    pregunta lo que falta y actualiza el spec. No codea hasta que apruebes.
 4. `/spec-plan <nombre>` — pasa a plan de ejecución con el spec como fuente de verdad.
 
+## Skills de Go y Vue
+
+Además del flujo de specs, `.claude/skills/` trae skills para el trabajo diario. La tabla de qué
+skill usar para cada tarea está en el `CLAUDE.md` de la raíz.
+
+- **Propias** (convenciones de este repo): `go-endpoint`, `go-model`, `go-errors`, `go-test`,
+  `vue-feature`, `api-contract-sync`, `verify`.
+- **Externas vendoreadas**: 9 de [samber/cc-skills-golang](https://github.com/samber/cc-skills-golang)
+  y 5 de [vuejs-ai/skills](https://github.com/vuejs-ai/skills). Origen, commit y cómo
+  actualizarlas: `.claude/third-party/README.md`.
+
 ## Copiar a otro repo Go/C#/TS
 
 Copiá la carpeta `ai-tools/` completa y `.claude/`. El motor es Node/TS puro (sin deps de
